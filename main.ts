@@ -1,10 +1,9 @@
-const { mkdirSync, writeFileSync } = require("node:fs");
+// Wallet mood entry: cash sprouting wings and leaving.
+// Exactly one code point, no trailing newline: gate is 1-280 chars.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-// 💸 money with wings: wallet bled out, cash gone. Single code point, no VS/ZWJ.
-const emoji = "\u{1F4B8}";
+const mood = "\u{1F4B8}";
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", emoji, "utf8");
-
-console.log(`emoji: ${emoji}`);
-console.log(`UTF-16 length: ${emoji.length}`);
-console.log(`code points: ${[...emoji].length}`);
+writeFileSync("/output/entry.txt", mood, "utf8");
+console.log(mood);
+console.log([...mood].length);
